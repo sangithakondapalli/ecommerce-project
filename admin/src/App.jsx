@@ -14,7 +14,7 @@ import List from './pages/List';           // Assuming this file exists
 import Orders from './pages/Orders'; // Assuming this file exists
 
 // Constants (ensure these are correctly defined)
-export const backendUrl = "http://localhost:5001"; 
+const backendUrl = import.meta.env.VITE_BACKEND_URL; 
 export const currency = "₹";
 
 function App() {
